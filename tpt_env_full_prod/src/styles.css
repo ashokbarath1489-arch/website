@@ -1,0 +1,8 @@
+
+body { margin:0; font-family: Arial, Helvetica, sans-serif; background:#f7fafc; color:#0f172a; }
+.header { background:white; padding:16px 24px; box-shadow:0 1px 4px rgba(2,6,23,0.06); display:flex; justify-content:space-between; align-items:center;}
+.container{max-width:1100px;margin:20px auto;padding:0 16px;}
+.card{background:white;padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.06);margin-bottom:16px;}
+.map-area{height:420px;border-radius:8px;overflow:hidden;}
+.btn{background:#0ea5a4;color:white;border:none;padding:8px 12px;border-radius:8px;cursor:pointer;}
+.small{font-size:0.9rem;color:#475569;}

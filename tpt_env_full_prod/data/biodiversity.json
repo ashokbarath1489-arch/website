@@ -1,0 +1,22 @@
+{
+  "species": [
+    {
+      "group": "Birds",
+      "common": "Indian Peafowl",
+      "scientific": "Pavo cristatus",
+      "status": "Common"
+    },
+    {
+      "group": "Mammals",
+      "common": "Indian Hare",
+      "scientific": "Lepus nigricollis",
+      "status": "Common"
+    },
+    {
+      "group": "Plants",
+      "common": "Neem",
+      "scientific": "Azadirachta indica",
+      "status": "Common"
+    }
+  ]
+}

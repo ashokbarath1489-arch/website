@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "G1",
+        "name": "Town Park"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.534,
+              12.519
+            ],
+            [
+              78.536,
+              12.519
+            ],
+            [
+              78.536,
+              12.521
+            ],
+            [
+              78.534,
+              12.521
+            ],
+            [
+              78.534,
+              12.519
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,855 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.56735320852445,
+          12.50945325096915
+        ]
+      },
+      "properties": {
+        "id": "SMP-1",
+        "soc": 0.35,
+        "pH": 5.65,
+        "EC": 0.88,
+        "K_mgkg": 78
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.56469660156752,
+          12.489116039035085
+        ]
+      },
+      "properties": {
+        "id": "SMP-2",
+        "soc": 1.59,
+        "pH": 6.22,
+        "EC": 0.25,
+        "K_mgkg": 306
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.54538073464363,
+          12.535619068805369
+        ]
+      },
+      "properties": {
+        "id": "SMP-3",
+        "soc": 0.86,
+        "pH": 7.47,
+        "EC": 1.06,
+        "K_mgkg": 228
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.51700635319467,
+          12.52356928975972
+        ]
+      },
+      "properties": {
+        "id": "SMP-4",
+        "soc": 0.26,
+        "pH": 6.82,
+        "EC": 0.14,
+        "K_mgkg": 80
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.55094641923777,
+          12.541755174529996
+        ]
+      },
+      "properties": {
+        "id": "SMP-5",
+        "soc": 1.47,
+        "pH": 5.57,
+        "EC": 1.35,
+        "K_mgkg": 65
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5251891572654,
+          12.514087420052745
+        ]
+      },
+      "properties": {
+        "id": "SMP-6",
+        "soc": 1.31,
+        "pH": 7.35,
+        "EC": 1.21,
+        "K_mgkg": 71
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.51491461029579,
+          12.526197514104181
+        ]
+      },
+      "properties": {
+        "id": "SMP-7",
+        "soc": 0.33,
+        "pH": 6.31,
+        "EC": 1.19,
+        "K_mgkg": 85
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5644268155884,
+          12.51789395997801
+        ]
+      },
+      "properties": {
+        "id": "SMP-8",
+        "soc": 0.45,
+        "pH": 7.12,
+        "EC": 0.34,
+        "K_mgkg": 63
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.52737943003442,
+          12.48851643012842
+        ]
+      },
+      "properties": {
+        "id": "SMP-9",
+        "soc": 0.36,
+        "pH": 5.66,
+        "EC": 0.44,
+        "K_mgkg": 258
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.54953826425074,
+          12.525806007972507
+        ]
+      },
+      "properties": {
+        "id": "SMP-10",
+        "soc": 0.75,
+        "pH": 6.75,
+        "EC": 1.24,
+        "K_mgkg": 132
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.51865769823534,
+          12.489206143606497
+        ]
+      },
+      "properties": {
+        "id": "SMP-11",
+        "soc": 1.91,
+        "pH": 5.53,
+        "EC": 0.51,
+        "K_mgkg": 268
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.53076343218032,
+          12.503994950903499
+        ]
+      },
+      "properties": {
+        "id": "SMP-12",
+        "soc": 0.58,
+        "pH": 5.7,
+        "EC": 0.97,
+        "K_mgkg": 94
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.54637815368707,
+          12.507828865574984
+        ]
+      },
+      "properties": {
+        "id": "SMP-13",
+        "soc": 1.18,
+        "pH": 7.32,
+        "EC": 1.03,
+        "K_mgkg": 247
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.56176072206517,
+          12.519895979431674
+        ]
+      },
+      "properties": {
+        "id": "SMP-14",
+        "soc": 1.29,
+        "pH": 5.91,
+        "EC": 0.47,
+        "K_mgkg": 240
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.53391902959282,
+          12.534511648443761
+        ]
+      },
+      "properties": {
+        "id": "SMP-15",
+        "soc": 0.98,
+        "pH": 6.72,
+        "EC": 1.16,
+        "K_mgkg": 211
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.54308693977312,
+          12.499087028120423
+        ]
+      },
+      "properties": {
+        "id": "SMP-16",
+        "soc": 1.93,
+        "pH": 6.72,
+        "EC": 1.18,
+        "K_mgkg": 84
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.56131259733672,
+          12.511048163613529
+        ]
+      },
+      "properties": {
+        "id": "SMP-17",
+        "soc": 0.57,
+        "pH": 6.89,
+        "EC": 1.19,
+        "K_mgkg": 56
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.53026185857998,
+          12.518102238459903
+        ]
+      },
+      "properties": {
+        "id": "SMP-18",
+        "soc": 1.48,
+        "pH": 6.9,
+        "EC": 1.25,
+        "K_mgkg": 135
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.53920245592187,
+          12.514846899893435
+        ]
+      },
+      "properties": {
+        "id": "SMP-19",
+        "soc": 1.7,
+        "pH": 6.67,
+        "EC": 0.04,
+        "K_mgkg": 154
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.51596178474752,
+          12.539875393190412
+        ]
+      },
+      "properties": {
+        "id": "SMP-20",
+        "soc": 1.19,
+        "pH": 6.62,
+        "EC": 1.41,
+        "K_mgkg": 82
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.55095188668669,
+          12.491028019863808
+        ]
+      },
+      "properties": {
+        "id": "SMP-21",
+        "soc": 0.91,
+        "pH": 6.54,
+        "EC": 1.01,
+        "K_mgkg": 374
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.55137564423049,
+          12.502680037464943
+        ]
+      },
+      "properties": {
+        "id": "SMP-22",
+        "soc": 0.57,
+        "pH": 7.22,
+        "EC": 0.49,
+        "K_mgkg": 230
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.51186352743306,
+          12.489121841668991
+        ]
+      },
+      "properties": {
+        "id": "SMP-23",
+        "soc": 1.09,
+        "pH": 5.64,
+        "EC": 0.82,
+        "K_mgkg": 273
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.53595585975035,
+          12.507230924590262
+        ]
+      },
+      "properties": {
+        "id": "SMP-24",
+        "soc": 1.93,
+        "pH": 6.62,
+        "EC": 0.45,
+        "K_mgkg": 378
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.51494750626053,
+          12.49539305257478
+        ]
+      },
+      "properties": {
+        "id": "SMP-25",
+        "soc": 0.87,
+        "pH": 7.22,
+        "EC": 1.29,
+        "K_mgkg": 297
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.56287263757818,
+          12.542022494108204
+        ]
+      },
+      "properties": {
+        "id": "SMP-26",
+        "soc": 1.05,
+        "pH": 5.81,
+        "EC": 1.24,
+        "K_mgkg": 378
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.53539553044382,
+          12.522220101644892
+        ]
+      },
+      "properties": {
+        "id": "SMP-27",
+        "soc": 1.71,
+        "pH": 7.36,
+        "EC": 1.5,
+        "K_mgkg": 147
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.52272159955082,
+          12.492640859159874
+        ]
+      },
+      "properties": {
+        "id": "SMP-28",
+        "soc": 1.61,
+        "pH": 7.45,
+        "EC": 0.64,
+        "K_mgkg": 133
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.56682511332227,
+          12.508907350950322
+        ]
+      },
+      "properties": {
+        "id": "SMP-29",
+        "soc": 1.63,
+        "pH": 7.23,
+        "EC": 1.1,
+        "K_mgkg": 332
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.53704250515788,
+          12.544114401828864
+        ]
+      },
+      "properties": {
+        "id": "SMP-30",
+        "soc": 1.16,
+        "pH": 6.33,
+        "EC": 1.41,
+        "K_mgkg": 129
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.51840729787725,
+          12.504597169269816
+        ]
+      },
+      "properties": {
+        "id": "SMP-31",
+        "soc": 0.46,
+        "pH": 7.34,
+        "EC": 0.77,
+        "K_mgkg": 146
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.56850189629826,
+          12.529514153592752
+        ]
+      },
+      "properties": {
+        "id": "SMP-32",
+        "soc": 0.24,
+        "pH": 7.42,
+        "EC": 0.74,
+        "K_mgkg": 347
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.51135644669766,
+          12.535884763537254
+        ]
+      },
+      "properties": {
+        "id": "SMP-33",
+        "soc": 0.79,
+        "pH": 6.96,
+        "EC": 0.96,
+        "K_mgkg": 292
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5377924262013,
+          12.509840174112117
+        ]
+      },
+      "properties": {
+        "id": "SMP-34",
+        "soc": 0.44,
+        "pH": 6.68,
+        "EC": 0.29,
+        "K_mgkg": 151
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5277253610739,
+          12.490019551101566
+        ]
+      },
+      "properties": {
+        "id": "SMP-35",
+        "soc": 0.66,
+        "pH": 5.9,
+        "EC": 0.28,
+        "K_mgkg": 294
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.52656302891951,
+          12.530799769997278
+        ]
+      },
+      "properties": {
+        "id": "SMP-36",
+        "soc": 1.72,
+        "pH": 6.2,
+        "EC": 0.46,
+        "K_mgkg": 340
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.51870467471394,
+          12.50959724052003
+        ]
+      },
+      "properties": {
+        "id": "SMP-37",
+        "soc": 1.33,
+        "pH": 7.35,
+        "EC": 0.22,
+        "K_mgkg": 186
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.55406804164883,
+          12.52609333776148
+        ]
+      },
+      "properties": {
+        "id": "SMP-38",
+        "soc": 0.25,
+        "pH": 7.46,
+        "EC": 1.46,
+        "K_mgkg": 120
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.54381858932118,
+          12.487368629154188
+        ]
+      },
+      "properties": {
+        "id": "SMP-39",
+        "soc": 1.08,
+        "pH": 5.6,
+        "EC": 1.35,
+        "K_mgkg": 257
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.51009528918233,
+          12.486809916602699
+        ]
+      },
+      "properties": {
+        "id": "SMP-40",
+        "soc": 1.89,
+        "pH": 5.93,
+        "EC": 0.53,
+        "K_mgkg": 388
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.54185352012671,
+          12.52470977995995
+        ]
+      },
+      "properties": {
+        "id": "SMP-41",
+        "soc": 1.33,
+        "pH": 7.43,
+        "EC": 0.86,
+        "K_mgkg": 175
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.51919047682695,
+          12.504990984598624
+        ]
+      },
+      "properties": {
+        "id": "SMP-42",
+        "soc": 1.91,
+        "pH": 5.77,
+        "EC": 0.92,
+        "K_mgkg": 314
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.53513354045948,
+          12.50705721358647
+        ]
+      },
+      "properties": {
+        "id": "SMP-43",
+        "soc": 0.91,
+        "pH": 5.6,
+        "EC": 0.16,
+        "K_mgkg": 67
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.54792003890252,
+          12.5356219280546
+        ]
+      },
+      "properties": {
+        "id": "SMP-44",
+        "soc": 1.2,
+        "pH": 6.4,
+        "EC": 1.14,
+        "K_mgkg": 227
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.54481615552447,
+          12.528331006683823
+        ]
+      },
+      "properties": {
+        "id": "SMP-45",
+        "soc": 1.63,
+        "pH": 7.1,
+        "EC": 0.51,
+        "K_mgkg": 186
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5266766582636,
+          12.538249637018732
+        ]
+      },
+      "properties": {
+        "id": "SMP-46",
+        "soc": 0.27,
+        "pH": 6.0,
+        "EC": 0.04,
+        "K_mgkg": 356
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.54151317491421,
+          12.536941043210753
+        ]
+      },
+      "properties": {
+        "id": "SMP-47",
+        "soc": 1.06,
+        "pH": 6.02,
+        "EC": 1.47,
+        "K_mgkg": 280
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5100170550745,
+          12.514508588657998
+        ]
+      },
+      "properties": {
+        "id": "SMP-48",
+        "soc": 1.47,
+        "pH": 6.65,
+        "EC": 0.53,
+        "K_mgkg": 322
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.52920579900436,
+          12.494416108494722
+        ]
+      },
+      "properties": {
+        "id": "SMP-49",
+        "soc": 1.51,
+        "pH": 6.49,
+        "EC": 0.4,
+        "K_mgkg": 133
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.53637212605082,
+          12.491608113156579
+        ]
+      },
+      "properties": {
+        "id": "SMP-50",
+        "soc": 0.84,
+        "pH": 6.79,
+        "EC": 0.38,
+        "K_mgkg": 182
+      }
+    }
+  ]
+}
